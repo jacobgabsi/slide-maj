@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- SlideEnregistreur : l'enregistreur de Slide, un programme a part (06/12/2026). .NET Framework 4.8 (present sur tout Windows 10/11) : il demarre sur
+       n'importe quel PC et ne depend pas de Slide. Le resultat (bin\SlideEnregistreur.exe) est recopie par Slide.vbproj dans data\Enregistreur\. -->
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <RootNamespace>EnregistreurTV</RootNamespace>
+    <AssemblyName>SlideEnregistreur</AssemblyName>
+    <StartupObject>EnregistreurTV.Enregistreur</StartupObject>
+    <MyType>Empty</MyType>
+    <OptionStrict>On</OptionStrict>
+    <OptionExplicit>On</OptionExplicit>
+    <Deterministic>true</Deterministic>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <OutputPath>bin\</OutputPath>
+    <DebugType>none</DebugType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="System.Security" />
+  </ItemGroup>
+
+</Project>
